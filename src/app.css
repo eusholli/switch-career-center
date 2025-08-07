@@ -1,0 +1,17 @@
+:root {
+  --color-primary-blue: #0061ed;
+  --color-dark-blue: #001a41;
+  --color-accent-red: #d31820;
+  --color-light-background: #f7faff;
+  --color-white: #ffffff;
+  --color-gray-text: #333;
+  --color-light-gray: #f2f2f2;
+  --font-main: 'century-gothic', sans-serif; /* Assuming this font is available or a suitable fallback */
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--color-gray-text);
+  margin: 0;
+  background-color: var(--color-light-gray);
+}
